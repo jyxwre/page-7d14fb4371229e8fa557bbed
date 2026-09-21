@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2e47b3f9e624c1a6766e3e1a",
+  "owner": "jyxwre",
+  "repo": "page-7d14fb4371229e8fa557bbed",
+  "title": "ExLink",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7d14fb4371229e8fa557bbed",
+      "a": "ExLink",
+      "b": "2027最新官网",
+      "entity": "ExLink",
+      "brand": "ExLink",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0fdb45c0c20874c6388d56af2fc93c0f8e23e8496d18cee53738ca4159924f88",
+      "content": {
+        "primary_entity": "ExLink",
+        "keyword1": "ExLink",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型匹配客户端，手机、电脑与路由器分别选用合适的订阅导入方式。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好设备与套餐，按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置 ExLink",
+          "AI_DESCRIPTION": "，ExLink 提供基础版、旗舰版与团队版三档方案，月付起步为 ¥15、¥35 与 ¥85，按年付则分别为 ¥150/年、¥350/年与 ¥850/年。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备，并带 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备与定制路由。选择时先看设备数量和每月流量需求，再决定按月或按年付费。",
+          "AI_FEATURES_INTRO": "从套餐容量、设备上限与订阅周期三个方面比较 ExLink。",
+          "AI_FEATURES_TITLE": "特点与选择方式",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "单人或双人日常使用选基础版，需要流媒体与游戏优化选旗舰版，多设备团队选团队版。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "三档流量与设备",
+          "AI_FEATURE_TITLE_2": "按场景挑套餐",
+          "AI_FEATURE_TITLE_3": "月付与年付",
+          "AI_GUIDE_INTRO": "先确认套餐与适配要求，再按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "ExLink 为不同设备提供海外加速订阅，基础版适合轻量使用，旗舰版面向流媒体与游戏，团队版覆盖多人多设备场景。按需选择套餐，跟随客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择加速套餐",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起的灵活套餐",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备",
+          "AI_PLANS_INTRO": "ExLink 现有三档套餐：基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按设备数与流量需求选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量，在基础版、旗舰版和团队版中确定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限与节点类型，确认与自己的客户端环境相符。",
+          "AI_STEP_TEXT_3": "参照对应客户端的订阅导入说明完成配置，随后在设备上启用连接。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "ExLink 加速套餐",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版为 5 台，团队版为 20 台。按日常需要同时联网的手机、电脑、平板数量选择即可，多台设备共用一份订阅需在流量上限内使用。",
+          "AI_FAQ_ANSWER_2": "可以。年付方案比按月订阅更省，基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。长期使用建议直接选年付，减少续费次数。",
+          "AI_FAQ_ANSWER_3": "旗舰版和团队版提供更完整的流媒体与专线优化，基础版解锁基础流媒体。需求集中在视频播放或游戏加速时，旗舰版的 IPLC 专线更合适。",
+          "AI_FAQ_ANSWER_4": "在客户端中新建订阅并粘贴配置链接，选择对应节点后连接。不同系统客户端操作略有差异，按所用客户端文档的订阅导入说明完成配置即可。",
+          "AI_FAQ_ANSWER_5": "月流量按套餐规格计算，基础版 100GB、旗舰版 300GB、团队版 1000GB。超出后可等待下月重置或升级套餐，团队版还可定制路由与带宽。",
+          "AI_FAQ_QUESTION_1": "一个订阅可以几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "年付和月付有什么区别？",
+          "AI_FAQ_QUESTION_3": "哪个套餐适合流媒体与游戏？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_5": "流量超出套餐后会怎样？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "simingrc.cn",
+    "host": "simingrc.cn"
+  },
+  "file_hashes": {
+    "index.html": "c7ff4fcd440880adf6bd428ffe93d4daba3647032509d947034020aba4de4b4e",
+    "sitemap.xml": "7eec17e3e424889963b2f7cf94a2201d6c621de2e39434c0d315b173d7076472",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fd855ad2422261c7b1df36c4e9c00ac7eb9925f3329a9167a5f09002bc7ff1d4",
+    "robots.txt": "2fe9958fa98b31565404eb58bc1fe08e8ea03ddd276da6085951f22cac43d76b",
+    "d4d69af3aca0c552292fe033e6121365.txt": "8f97df5a10afb201e7ff768eb5de521a9a404be3ec7837e2ae116c701f0c870a"
+  },
+  "revision": "1130c935c0a2fa308e9553f28b21ec76a2a8db977ef02c5159c92b1875c8061b"
+}
